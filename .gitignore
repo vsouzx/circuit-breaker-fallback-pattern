@@ -1,0 +1,10 @@
+# Claude / IDE
+.claude/
+.idea/
+
+# Docs internos
+docs/
+CLAUDE.md
+
+# Build
+target/
